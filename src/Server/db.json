@@ -1,0 +1,61 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Interstellar",
+      "genre": "Sci-Fi",
+      "year": 2014,
+      "description": "A team of explorers travels through a wormhole in space to find a new home for humanity.",
+      "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "title": "Inception",
+      "genre": "Sci-Fi / Thriller",
+      "year": 2010,
+      "description": "A skilled thief enters people's dreams to steal secrets.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROhkPF_mNRsy-rWveUezD0ihc-Jxxk_cZdUyquCMdCgw6wg8n3yMz8IWEF&s=10",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "genre": "Fantasy / Adventure",
+      "year": 2001,
+      "description": "A young hobbit begins a dangerous journey to destroy a powerful ring.",
+      "image": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Fight Club",
+      "genre": "Drama / Thriller",
+      "year": 1999,
+      "description": "An office worker meets an unusual man and starts an underground club.",
+      "image": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Dune",
+      "genre": "Sci-Fi / Adventure",
+      "year": 2021,
+      "description": "A young man travels to a dangerous desert planet that holds an important resource.",
+      "image": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
+    },
+    {
+      "title": "Kill",
+      "genre": "Action/Thriller",
+      "year": 2024,
+      "description": "Tensions rise as armed criminals seize control of a train full of passengers. Amrit, a commando, springs into action to protect his loved ones and combat the dangerous attackers.",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjI1ZjM3NjUtYTc1Ni00ODJmLWI5YjQtMWZiZTAyNTFiZGY1XkEyXkFqcGc@._V1_.jpg",
+      "id": "fDqyrR_WGrs"
+    },
+    {
+      "title": " The Fast and the Furious",
+      "genre": "Crime/Thriller",
+      "year": 2001,
+      "description": "An undercover Los Angeles police officer infiltrates an illegal street racing crew suspected of high-speed cargo hijackings.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJezLiJti00yYArtunO1dZSV1ROaSzq-0jkwdAfTYCd-56DB5M26yzjWEr4oYpUdEqsBkmNjmMdiEBr9Gi8dYX9VT01RLBFdy_of48gQ&s=10",
+      "id": "hUYIydTme7s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
