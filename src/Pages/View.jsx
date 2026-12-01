@@ -19,8 +19,7 @@ function View() {
     }
   }
 
-  useEffect(() => {
-    getMovie()
+  useEffect(() => { getMovie()
   }, [id])
 
   if (!movie) {
